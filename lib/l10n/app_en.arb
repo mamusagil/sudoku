@@ -1,0 +1,13 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sudoku",
+  "headerTitle": "SUDOKU",
+  "tagline": "Mind training starts here",
+  "difficultyEasy": "Easy",
+  "difficultyMedium": "Medium",
+  "difficultyHard": "Hard",
+  "statTime": "TIME",
+  "statMistakes": "MISTAKES",
+  "statHints": "HINTS",
+  "newGame": "New Game"
+}

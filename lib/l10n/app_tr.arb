@@ -1,0 +1,13 @@
+{
+  "@@locale": "tr",
+  "appTitle": "Sudoku",
+  "headerTitle": "SUDOKU",
+  "tagline": "Zihin antrenmanı burada başlar",
+  "difficultyEasy": "Kolay",
+  "difficultyMedium": "Orta",
+  "difficultyHard": "Zor",
+  "statTime": "SÜRE",
+  "statMistakes": "HATA",
+  "statHints": "İPUCU",
+  "newGame": "Yeni Oyun"
+}

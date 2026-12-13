@@ -10,6 +10,9 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
+  errors:
+    # Project uses package:flutter/material.dart (Material 3), not material_ui.
+    deprecated_member_use: ignore
   exclude:
     - build/**
     - android/**
