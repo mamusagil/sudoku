@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:sudoku/app.dart';
@@ -12,10 +10,6 @@ void main() {
   });
 
   testWidgets('Sudoku home page smoke test', (WidgetTester tester) async {
-    tester.view.devicePixelRatio = 1;
-    tester.view.physicalSize = const Size(800, 1200);
-    addTearDown(tester.view.reset);
-
     await tester.pumpWidget(const SudokuApp());
     await tester.pump();
 

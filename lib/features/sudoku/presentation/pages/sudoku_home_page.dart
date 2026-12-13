@@ -28,25 +28,38 @@ class _SudokuHomeView extends StatelessWidget {
 
     return Scaffold(
       body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 20),
-          child: Column(
-            children: [
-              const SizedBox(height: 20),
-              _Header(l10n: l10n),
-              const SizedBox(height: 24),
-              _DifficultySelector(l10n: l10n),
-              const SizedBox(height: 24),
-              _GameInfo(l10n: l10n),
-              const SizedBox(height: 20),
-              const _SudokuBoard(),
-              const SizedBox(height: 24),
-              const _NumberPad(),
-              const Spacer(),
-              _NewGameButton(label: l10n.newGame),
-              const SizedBox(height: 16),
-            ],
-          ),
+        child: LayoutBuilder(
+          builder: (context, constraints) {
+            return SingleChildScrollView(
+              padding: const EdgeInsets.fromLTRB(20, 20, 20, 16),
+              child: ConstrainedBox(
+                constraints: BoxConstraints(minHeight: constraints.maxHeight),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        _Header(l10n: l10n),
+                        const SizedBox(height: 24),
+                        _DifficultySelector(l10n: l10n),
+                        const SizedBox(height: 24),
+                        _GameInfo(l10n: l10n),
+                        const SizedBox(height: 20),
+                        const _SudokuBoard(),
+                        const SizedBox(height: 24),
+                        const _NumberPad(),
+                      ],
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.only(top: 24),
+                      child: _NewGameButton(label: l10n.newGame),
+                    ),
+                  ],
+                ),
+              ),
+            );
+          },
         ),
       ),
     );
@@ -61,18 +74,27 @@ class _Header extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              l10n.headerTitle,
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-            Text(l10n.tagline, style: Theme.of(context).textTheme.bodySmall),
-          ],
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                l10n.headerTitle,
+                style: Theme.of(context).textTheme.headlineMedium,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+              Text(
+                l10n.tagline,
+                style: Theme.of(context).textTheme.bodySmall,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+              ),
+            ],
+          ),
         ),
+        const SizedBox(width: 12),
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
@@ -121,6 +143,8 @@ class _DifficultySelector extends StatelessWidget {
                   child: Text(
                     level.$2,
                     textAlign: TextAlign.center,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
                     style: TextStyle(
                       fontWeight: FontWeight.w600,
                       color: isSelected ? Colors.white : Colors.black54,
