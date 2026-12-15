@@ -19,7 +19,12 @@ Flutter/App.framework
 Flutter/Flutter.framework
 Flutter/Flutter.podspec
 Flutter/Generated.xcconfig
-Flutter/ephemeral/
+Flutter/ephemeral/*
+# Checked in so Xcode Cloud can resolve SPM before ci_post_clone runs; CI regenerates via flutter pub get.
+!Flutter/ephemeral/Packages/
+Flutter/ephemeral/Packages/*
+!Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage/
+!Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage/**
 Flutter/app.flx
 Flutter/app.zip
 Flutter/flutter_assets/
