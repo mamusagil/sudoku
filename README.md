@@ -1,6 +1,10 @@
-# sudoku
+# Sudoku Just
 
-A new Flutter project.
+A Flutter Sudoku game (TR/EN).
+
+## Privacy Policy
+
+See [PRIVACY.md](PRIVACY.md).
 
 ## Getting Started
 
