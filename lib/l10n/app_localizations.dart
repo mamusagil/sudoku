@@ -97,63 +97,255 @@ abstract class AppLocalizations {
 
   /// No description provided for @appTitle.
   ///
-  /// In tr, this message translates to:
+  /// In en, this message translates to:
   /// **'Sudoku'**
   String get appTitle;
 
   /// No description provided for @headerTitle.
   ///
-  /// In tr, this message translates to:
-  /// **'SUDOKU'**
+  /// In en, this message translates to:
+  /// **'Sudoku'**
   String get headerTitle;
 
   /// No description provided for @tagline.
   ///
-  /// In tr, this message translates to:
-  /// **'Zihin antrenmanı burada başlar'**
+  /// In en, this message translates to:
+  /// **'Mind training starts here'**
   String get tagline;
+
+  /// No description provided for @difficultyBeginner.
+  ///
+  /// In en, this message translates to:
+  /// **'Beginner'**
+  String get difficultyBeginner;
 
   /// No description provided for @difficultyEasy.
   ///
-  /// In tr, this message translates to:
-  /// **'Kolay'**
+  /// In en, this message translates to:
+  /// **'Easy'**
   String get difficultyEasy;
 
   /// No description provided for @difficultyMedium.
   ///
-  /// In tr, this message translates to:
-  /// **'Orta'**
+  /// In en, this message translates to:
+  /// **'Medium'**
   String get difficultyMedium;
 
   /// No description provided for @difficultyHard.
   ///
-  /// In tr, this message translates to:
-  /// **'Zor'**
+  /// In en, this message translates to:
+  /// **'Hard'**
   String get difficultyHard;
+
+  /// No description provided for @difficultyCetin.
+  ///
+  /// In en, this message translates to:
+  /// **'Expert'**
+  String get difficultyCetin;
+
+  /// No description provided for @difficultySelect.
+  ///
+  /// In en, this message translates to:
+  /// **'Level'**
+  String get difficultySelect;
 
   /// No description provided for @statTime.
   ///
-  /// In tr, this message translates to:
-  /// **'SÜRE'**
+  /// In en, this message translates to:
+  /// **'TIME'**
   String get statTime;
 
   /// No description provided for @statMistakes.
   ///
-  /// In tr, this message translates to:
-  /// **'HATA'**
+  /// In en, this message translates to:
+  /// **'Mistakes'**
   String get statMistakes;
 
   /// No description provided for @statHints.
   ///
-  /// In tr, this message translates to:
-  /// **'İPUCU'**
+  /// In en, this message translates to:
+  /// **'HINTS'**
   String get statHints;
 
   /// No description provided for @newGame.
   ///
-  /// In tr, this message translates to:
-  /// **'Yeni Oyun'**
+  /// In en, this message translates to:
+  /// **'New Game'**
   String get newGame;
+
+  /// No description provided for @startGame.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get startGame;
+
+  /// No description provided for @puzzleComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Congratulations! Puzzle solved.'**
+  String get puzzleComplete;
+
+  /// No description provided for @victoryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Congratulations, you finished!'**
+  String get victoryTitle;
+
+  /// No description provided for @victoryDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get victoryDone;
+
+  /// No description provided for @erase.
+  ///
+  /// In en, this message translates to:
+  /// **'Erase'**
+  String get erase;
+
+  /// No description provided for @notes.
+  ///
+  /// In en, this message translates to:
+  /// **'Notes'**
+  String get notes;
+
+  /// No description provided for @hintNeedsEmptyCell.
+  ///
+  /// In en, this message translates to:
+  /// **'Select an empty cell to use a hint.'**
+  String get hintNeedsEmptyCell;
+
+  /// No description provided for @hintNoneLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'No hints remaining.'**
+  String get hintNoneLeft;
+
+  /// No description provided for @resumeGame.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume'**
+  String get resumeGame;
+
+  /// No description provided for @gameMenuRestart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start new game'**
+  String get gameMenuRestart;
+
+  /// No description provided for @gameMenuExit.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave game'**
+  String get gameMenuExit;
+
+  /// No description provided for @gameOverTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Game over'**
+  String get gameOverTitle;
+
+  /// No description provided for @gameOverMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'You have no mistakes left.'**
+  String get gameOverMessage;
+
+  /// No description provided for @tryAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get tryAgain;
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settingsTitle;
+
+  /// No description provided for @settingsLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get settingsLanguage;
+
+  /// No description provided for @languageTurkish.
+  ///
+  /// In en, this message translates to:
+  /// **'Türkçe'**
+  String get languageTurkish;
+
+  /// No description provided for @languageEnglish.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get languageEnglish;
+
+  /// No description provided for @settingsDarkMode.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark mode'**
+  String get settingsDarkMode;
+
+  /// No description provided for @settingsRules.
+  ///
+  /// In en, this message translates to:
+  /// **'Game rules'**
+  String get settingsRules;
+
+  /// No description provided for @rulesClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get rulesClose;
+
+  /// No description provided for @rulesBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Sudoku is played on a 9×9 grid. Fill the grid so each row, column, and 3×3 box contains the digits 1–9 exactly once.\n\n• Dark/given numbers are clues and cannot be changed.\n• Tap an empty cell, then pick a number from the pad.\n• Tap the same number again to clear the cell.\n• Use Notes mode for pencil marks in the smaller row.\n• Tap the timer control to pause or resume.\n• Choose New Game and pick Beginner, Easy, Medium, Hard, or Expert for different clue and mistake limits.\n• When mistakes run out, the game ends; use Try again to restart.'**
+  String get rulesBody;
+
+  /// No description provided for @blockPuzzleEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'Block Sudoku'**
+  String get blockPuzzleEntry;
+
+  /// No description provided for @blockPuzzleTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Block Sudoku'**
+  String get blockPuzzleTitle;
+
+  /// No description provided for @blockPuzzleScore.
+  ///
+  /// In en, this message translates to:
+  /// **'Score'**
+  String get blockPuzzleScore;
+
+  /// No description provided for @blockPuzzleBest.
+  ///
+  /// In en, this message translates to:
+  /// **'Best'**
+  String get blockPuzzleBest;
+
+  /// No description provided for @blockPuzzleGameOverTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No moves left'**
+  String get blockPuzzleGameOverTitle;
+
+  /// No description provided for @blockPuzzlePlayAgain.
+  ///
+  /// In en, this message translates to:
+  /// **'Play again'**
+  String get blockPuzzlePlayAgain;
+
+  /// No description provided for @blockPuzzleHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Drag the blocks onto the grid. Fill a row, a column or a 3×3 box to clear it.'**
+  String get blockPuzzleHint;
 }
 
 class _AppLocalizationsDelegate
